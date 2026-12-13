@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "premiumcraft",
+  "version": "1.0.1+26.3",
+  "name": "The Ore Exchange",
+  "description": "Trade ores and other resources for credits, then spend them in The Ore Exchange to unlock everyday Minecraft abilities. A configurable Fabric survival challenge using in-game resources.",
+  "authors": [
+    "Brayden Watt"
+  ],
+  "license": "MIT",
+  "icon": "assets/premiumcraft/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.pranklabs.paywall.PaywallMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": ">=0.166.2"
+  },
+  "mixins": [
+    "premiumcraft.mixins.json"
+  ]
+}
