@@ -66,4 +66,4 @@ Operators bypass the locks by default. Set `exemptOperators` to `false` in the c
 
 ## License
 
-MIT
+CC0-1.0
