@@ -1,32 +1,7 @@
 # The Ore Exchange
 
-Trade ores and other resources for credits, then use those credits to unlock everyday Minecraft abilities. Start with free trials for actions like mining and jumping. Open the shop with `/premium` to see what you can buy next.
+The rights to mining, jumping, and even opening doors are now locked behind a paywall. Use free trials to get started, bring ore to The Ore Exchange, and spend the credits you earn on the abilities you want to unlock first. Open the shop with /premium or check your progress with /premium status.
 
-The default setup starts players with nine hotbar slots and ten hearts. A single purchase unlocks all four armor slots. The economy uses in-game resources.
+All purchases use in-game credits earned from resources. Players start with a full hotbar and ten hearts, and the four armor slots are covered by one purchase by default. However, if you want an even harder challenge, extra hotbar slots, armor slots, and health can be disabled by default and require unlocking them as well.
 
-## Installation
-
-- Minecraft Java Edition 26.3 and Java 25
-- Fabric Loader 0.20.1 or later
-- Fabric API 0.166.2+26.3 or later
-- Install the mod JAR in your Fabric server or singleplayer profile
-
-## Commands
-
-| Command | Purpose |
-|---|---|
-| `/premium` | Open the exchange |
-| `/premium status` | Check unlocks and trials |
-| `/premium balance` | Check credits |
-| `/premium rates` | See exchange rates |
-| `/premium config` | Open operator controls for feature locks, trials, hotbar access, and armor bundling |
-| `/premium config reload` | Reload settings after an operator edits the config file |
-| `/premium difficulty [multiplier]` | View or change prices as an operator |
-
-Vertical Mobility starts with 20 trial jumps. Each trial jump shows the remaining uses, and the last shows the expiration notice.
-
-Settings and player data retain their existing filenames, `config/premiumcraft.json` and `config/premiumcraft-accounts.json`. The internal mod ID remains `premiumcraft`.
-
-## License
-
-MIT.
+Server operators can use /premium config to adjust feature locks, trial allowances, hotbar access, and armor bundling.
